@@ -1,0 +1,4 @@
+fastapi
+networkx
+requests
+uvicorn
